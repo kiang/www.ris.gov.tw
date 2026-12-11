@@ -1,0 +1,2946 @@
+[
+    {
+        "county": "新北市",
+        "city": "板橋區",
+        "households": 240073,
+        "population": 546873,
+        "male": 263571,
+        "female": 283302
+    },
+    {
+        "county": "新北市",
+        "city": "三重區",
+        "households": 175144,
+        "population": 382340,
+        "male": 186031,
+        "female": 196309
+    },
+    {
+        "county": "新北市",
+        "city": "中和區",
+        "households": 184187,
+        "population": 401542,
+        "male": 192278,
+        "female": 209264
+    },
+    {
+        "county": "新北市",
+        "city": "永和區",
+        "households": 95891,
+        "population": 209415,
+        "male": 98594,
+        "female": 110821
+    },
+    {
+        "county": "新北市",
+        "city": "新莊區",
+        "households": 178612,
+        "population": 419512,
+        "male": 202874,
+        "female": 216638
+    },
+    {
+        "county": "新北市",
+        "city": "新店區",
+        "households": 144500,
+        "population": 305103,
+        "male": 145301,
+        "female": 159802
+    },
+    {
+        "county": "新北市",
+        "city": "樹林區",
+        "households": 72114,
+        "population": 175932,
+        "male": 87049,
+        "female": 88883
+    },
+    {
+        "county": "新北市",
+        "city": "鶯歌區",
+        "households": 37671,
+        "population": 89423,
+        "male": 44548,
+        "female": 44875
+    },
+    {
+        "county": "新北市",
+        "city": "三峽區",
+        "households": 49601,
+        "population": 114913,
+        "male": 56929,
+        "female": 57984
+    },
+    {
+        "county": "新北市",
+        "city": "淡水區",
+        "households": 108649,
+        "population": 210398,
+        "male": 99568,
+        "female": 110830
+    },
+    {
+        "county": "新北市",
+        "city": "汐止區",
+        "households": 102952,
+        "population": 212090,
+        "male": 102474,
+        "female": 109616
+    },
+    {
+        "county": "新北市",
+        "city": "瑞芳區",
+        "households": 16191,
+        "population": 34998,
+        "male": 17668,
+        "female": 17330
+    },
+    {
+        "county": "新北市",
+        "city": "土城區",
+        "households": 103726,
+        "population": 242776,
+        "male": 117999,
+        "female": 124777
+    },
+    {
+        "county": "新北市",
+        "city": "蘆洲區",
+        "households": 79340,
+        "population": 194877,
+        "male": 94942,
+        "female": 99935
+    },
+    {
+        "county": "新北市",
+        "city": "五股區",
+        "households": 41972,
+        "population": 95174,
+        "male": 47269,
+        "female": 47905
+    },
+    {
+        "county": "新北市",
+        "city": "泰山區",
+        "households": 33030,
+        "population": 78369,
+        "male": 38409,
+        "female": 39960
+    },
+    {
+        "county": "新北市",
+        "city": "林口區",
+        "households": 62132,
+        "population": 139655,
+        "male": 67397,
+        "female": 72258
+    },
+    {
+        "county": "新北市",
+        "city": "深坑區",
+        "households": 10753,
+        "population": 23478,
+        "male": 11669,
+        "female": 11809
+    },
+    {
+        "county": "新北市",
+        "city": "石碇區",
+        "households": 3301,
+        "population": 6825,
+        "male": 3692,
+        "female": 3133
+    },
+    {
+        "county": "新北市",
+        "city": "坪林區",
+        "households": 2547,
+        "population": 6038,
+        "male": 3254,
+        "female": 2784
+    },
+    {
+        "county": "新北市",
+        "city": "三芝區",
+        "households": 10876,
+        "population": 21955,
+        "male": 11238,
+        "female": 10717
+    },
+    {
+        "county": "新北市",
+        "city": "石門區",
+        "households": 4242,
+        "population": 9828,
+        "male": 5120,
+        "female": 4708
+    },
+    {
+        "county": "新北市",
+        "city": "八里區",
+        "households": 20201,
+        "population": 43576,
+        "male": 21540,
+        "female": 22036
+    },
+    {
+        "county": "新北市",
+        "city": "平溪區",
+        "households": 2080,
+        "population": 3845,
+        "male": 2183,
+        "female": 1662
+    },
+    {
+        "county": "新北市",
+        "city": "雙溪區",
+        "households": 3505,
+        "population": 7323,
+        "male": 4002,
+        "female": 3321
+    },
+    {
+        "county": "新北市",
+        "city": "貢寮區",
+        "households": 4210,
+        "population": 10195,
+        "male": 5158,
+        "female": 5037
+    },
+    {
+        "county": "新北市",
+        "city": "金山區",
+        "households": 7707,
+        "population": 19481,
+        "male": 9602,
+        "female": 9879
+    },
+    {
+        "county": "新北市",
+        "city": "萬里區",
+        "households": 7976,
+        "population": 19899,
+        "male": 9869,
+        "female": 10030
+    },
+    {
+        "county": "新北市",
+        "city": "烏來區",
+        "households": 1912,
+        "population": 6133,
+        "male": 2968,
+        "female": 3165
+    },
+    {
+        "county": "臺北市",
+        "city": "松山區",
+        "households": 81278,
+        "population": 185607,
+        "male": 86112,
+        "female": 99495
+    },
+    {
+        "county": "臺北市",
+        "city": "信義區",
+        "households": 91075,
+        "population": 198982,
+        "male": 93186,
+        "female": 105796
+    },
+    {
+        "county": "臺北市",
+        "city": "大安區",
+        "households": 121026,
+        "population": 279628,
+        "male": 128737,
+        "female": 150891
+    },
+    {
+        "county": "臺北市",
+        "city": "中山區",
+        "households": 103882,
+        "population": 210414,
+        "male": 96000,
+        "female": 114414
+    },
+    {
+        "county": "臺北市",
+        "city": "中正區",
+        "households": 65817,
+        "population": 142571,
+        "male": 67161,
+        "female": 75410
+    },
+    {
+        "county": "臺北市",
+        "city": "大同區",
+        "households": 54743,
+        "population": 115548,
+        "male": 55004,
+        "female": 60544
+    },
+    {
+        "county": "臺北市",
+        "city": "萬華區",
+        "households": 81676,
+        "population": 166954,
+        "male": 80361,
+        "female": 86593
+    },
+    {
+        "county": "臺北市",
+        "city": "文山區",
+        "households": 111320,
+        "population": 252060,
+        "male": 119171,
+        "female": 132889
+    },
+    {
+        "county": "臺北市",
+        "city": "南港區",
+        "households": 50404,
+        "population": 111453,
+        "male": 53522,
+        "female": 57931
+    },
+    {
+        "county": "臺北市",
+        "city": "內湖區",
+        "households": 112194,
+        "population": 265332,
+        "male": 125208,
+        "female": 140124
+    },
+    {
+        "county": "臺北市",
+        "city": "士林區",
+        "households": 109569,
+        "population": 255306,
+        "male": 121846,
+        "female": 133460
+    },
+    {
+        "county": "臺北市",
+        "city": "北投區",
+        "households": 101847,
+        "population": 233937,
+        "male": 110904,
+        "female": 123033
+    },
+    {
+        "county": "桃園市",
+        "city": "桃園區",
+        "households": 211938,
+        "population": 478557,
+        "male": 229376,
+        "female": 249181
+    },
+    {
+        "county": "桃園市",
+        "city": "中壢區",
+        "households": 193083,
+        "population": 438766,
+        "male": 213137,
+        "female": 225629
+    },
+    {
+        "county": "桃園市",
+        "city": "大溪區",
+        "households": 37985,
+        "population": 93218,
+        "male": 47164,
+        "female": 46054
+    },
+    {
+        "county": "桃園市",
+        "city": "楊梅區",
+        "households": 75774,
+        "population": 183195,
+        "male": 91112,
+        "female": 92083
+    },
+    {
+        "county": "桃園市",
+        "city": "蘆竹區",
+        "households": 71475,
+        "population": 170835,
+        "male": 83848,
+        "female": 86987
+    },
+    {
+        "county": "桃園市",
+        "city": "大園區",
+        "households": 39775,
+        "population": 91898,
+        "male": 46353,
+        "female": 45545
+    },
+    {
+        "county": "桃園市",
+        "city": "龜山區",
+        "households": 89421,
+        "population": 190886,
+        "male": 93426,
+        "female": 97460
+    },
+    {
+        "county": "桃園市",
+        "city": "八德區",
+        "households": 90199,
+        "population": 216859,
+        "male": 106801,
+        "female": 110058
+    },
+    {
+        "county": "桃園市",
+        "city": "龍潭區",
+        "households": 51644,
+        "population": 126596,
+        "male": 62664,
+        "female": 63932
+    },
+    {
+        "county": "桃園市",
+        "city": "平鎮區",
+        "households": 91073,
+        "population": 226704,
+        "male": 111596,
+        "female": 115108
+    },
+    {
+        "county": "桃園市",
+        "city": "新屋區",
+        "households": 20453,
+        "population": 49784,
+        "male": 26190,
+        "female": 23594
+    },
+    {
+        "county": "桃園市",
+        "city": "觀音區",
+        "households": 32881,
+        "population": 78565,
+        "male": 40307,
+        "female": 38258
+    },
+    {
+        "county": "桃園市",
+        "city": "復興區",
+        "households": 4189,
+        "population": 13287,
+        "male": 6855,
+        "female": 6432
+    },
+    {
+        "county": "臺中市",
+        "city": "中區",
+        "households": 9022,
+        "population": 17921,
+        "male": 8649,
+        "female": 9272
+    },
+    {
+        "county": "臺中市",
+        "city": "東區",
+        "households": 34121,
+        "population": 77594,
+        "male": 37906,
+        "female": 39688
+    },
+    {
+        "county": "臺中市",
+        "city": "南區",
+        "households": 58680,
+        "population": 128425,
+        "male": 60815,
+        "female": 67610
+    },
+    {
+        "county": "臺中市",
+        "city": "西區",
+        "households": 51618,
+        "population": 112415,
+        "male": 52540,
+        "female": 59875
+    },
+    {
+        "county": "臺中市",
+        "city": "北區",
+        "households": 68006,
+        "population": 142958,
+        "male": 67436,
+        "female": 75522
+    },
+    {
+        "county": "臺中市",
+        "city": "西屯區",
+        "households": 107226,
+        "population": 238702,
+        "male": 113171,
+        "female": 125531
+    },
+    {
+        "county": "臺中市",
+        "city": "南屯區",
+        "households": 80994,
+        "population": 186258,
+        "male": 88048,
+        "female": 98210
+    },
+    {
+        "county": "臺中市",
+        "city": "北屯區",
+        "households": 140163,
+        "population": 319533,
+        "male": 150824,
+        "female": 168709
+    },
+    {
+        "county": "臺中市",
+        "city": "豐原區",
+        "households": 60920,
+        "population": 160526,
+        "male": 78424,
+        "female": 82102
+    },
+    {
+        "county": "臺中市",
+        "city": "東勢區",
+        "households": 18708,
+        "population": 46006,
+        "male": 23334,
+        "female": 22672
+    },
+    {
+        "county": "臺中市",
+        "city": "大甲區",
+        "households": 26834,
+        "population": 72381,
+        "male": 36150,
+        "female": 36231
+    },
+    {
+        "county": "臺中市",
+        "city": "清水區",
+        "households": 36226,
+        "population": 90347,
+        "male": 45898,
+        "female": 44449
+    },
+    {
+        "county": "臺中市",
+        "city": "沙鹿區",
+        "households": 39889,
+        "population": 101989,
+        "male": 50909,
+        "female": 51080
+    },
+    {
+        "county": "臺中市",
+        "city": "梧棲區",
+        "households": 28305,
+        "population": 68100,
+        "male": 33760,
+        "female": 34340
+    },
+    {
+        "county": "臺中市",
+        "city": "后里區",
+        "households": 19058,
+        "population": 52529,
+        "male": 26367,
+        "female": 26162
+    },
+    {
+        "county": "臺中市",
+        "city": "神岡區",
+        "households": 22584,
+        "population": 62939,
+        "male": 32047,
+        "female": 30892
+    },
+    {
+        "county": "臺中市",
+        "city": "潭子區",
+        "households": 42792,
+        "population": 109097,
+        "male": 53523,
+        "female": 55574
+    },
+    {
+        "county": "臺中市",
+        "city": "大雅區",
+        "households": 34178,
+        "population": 94061,
+        "male": 46621,
+        "female": 47440
+    },
+    {
+        "county": "臺中市",
+        "city": "新社區",
+        "households": 8524,
+        "population": 22368,
+        "male": 11523,
+        "female": 10845
+    },
+    {
+        "county": "臺中市",
+        "city": "石岡區",
+        "households": 5132,
+        "population": 13514,
+        "male": 6950,
+        "female": 6564
+    },
+    {
+        "county": "臺中市",
+        "city": "外埔區",
+        "households": 11358,
+        "population": 30596,
+        "male": 15600,
+        "female": 14996
+    },
+    {
+        "county": "臺中市",
+        "city": "大安區",
+        "households": 6208,
+        "population": 17282,
+        "male": 9080,
+        "female": 8202
+    },
+    {
+        "county": "臺中市",
+        "city": "烏日區",
+        "households": 34133,
+        "population": 82563,
+        "male": 40732,
+        "female": 41831
+    },
+    {
+        "county": "臺中市",
+        "city": "大肚區",
+        "households": 20682,
+        "population": 54701,
+        "male": 27739,
+        "female": 26962
+    },
+    {
+        "county": "臺中市",
+        "city": "龍井區",
+        "households": 30085,
+        "population": 79394,
+        "male": 39790,
+        "female": 39604
+    },
+    {
+        "county": "臺中市",
+        "city": "霧峰區",
+        "households": 23112,
+        "population": 61969,
+        "male": 31393,
+        "female": 30576
+    },
+    {
+        "county": "臺中市",
+        "city": "太平區",
+        "households": 80952,
+        "population": 201871,
+        "male": 98877,
+        "female": 102994
+    },
+    {
+        "county": "臺中市",
+        "city": "大里區",
+        "households": 81236,
+        "population": 210057,
+        "male": 101995,
+        "female": 108062
+    },
+    {
+        "county": "臺中市",
+        "city": "和平區",
+        "households": 4727,
+        "population": 10382,
+        "male": 5546,
+        "female": 4836
+    },
+    {
+        "county": "臺南市",
+        "city": "新營區",
+        "households": 32126,
+        "population": 73944,
+        "male": 36114,
+        "female": 37830
+    },
+    {
+        "county": "臺南市",
+        "city": "鹽水區",
+        "households": 10378,
+        "population": 23227,
+        "male": 12081,
+        "female": 11146
+    },
+    {
+        "county": "臺南市",
+        "city": "白河區",
+        "households": 10724,
+        "population": 24595,
+        "male": 12772,
+        "female": 11823
+    },
+    {
+        "county": "臺南市",
+        "city": "柳營區",
+        "households": 8368,
+        "population": 19586,
+        "male": 10176,
+        "female": 9410
+    },
+    {
+        "county": "臺南市",
+        "city": "後壁區",
+        "households": 9021,
+        "population": 20536,
+        "male": 10598,
+        "female": 9938
+    },
+    {
+        "county": "臺南市",
+        "city": "東山區",
+        "households": 8136,
+        "population": 18150,
+        "male": 9678,
+        "female": 8472
+    },
+    {
+        "county": "臺南市",
+        "city": "麻豆區",
+        "households": 17937,
+        "population": 42487,
+        "male": 21484,
+        "female": 21003
+    },
+    {
+        "county": "臺南市",
+        "city": "下營區",
+        "households": 9475,
+        "population": 21441,
+        "male": 11034,
+        "female": 10407
+    },
+    {
+        "county": "臺南市",
+        "city": "六甲區",
+        "households": 8622,
+        "population": 20599,
+        "male": 10647,
+        "female": 9952
+    },
+    {
+        "county": "臺南市",
+        "city": "官田區",
+        "households": 8729,
+        "population": 20434,
+        "male": 10402,
+        "female": 10032
+    },
+    {
+        "county": "臺南市",
+        "city": "大內區",
+        "households": 3654,
+        "population": 8311,
+        "male": 4461,
+        "female": 3850
+    },
+    {
+        "county": "臺南市",
+        "city": "佳里區",
+        "households": 23672,
+        "population": 57994,
+        "male": 28511,
+        "female": 29483
+    },
+    {
+        "county": "臺南市",
+        "city": "學甲區",
+        "households": 10355,
+        "population": 24222,
+        "male": 12392,
+        "female": 11830
+    },
+    {
+        "county": "臺南市",
+        "city": "西港區",
+        "households": 9776,
+        "population": 24702,
+        "male": 12446,
+        "female": 12256
+    },
+    {
+        "county": "臺南市",
+        "city": "七股區",
+        "households": 8105,
+        "population": 20125,
+        "male": 10420,
+        "female": 9705
+    },
+    {
+        "county": "臺南市",
+        "city": "將軍區",
+        "households": 7086,
+        "population": 17301,
+        "male": 8827,
+        "female": 8474
+    },
+    {
+        "county": "臺南市",
+        "city": "北門區",
+        "households": 3904,
+        "population": 9281,
+        "male": 4676,
+        "female": 4605
+    },
+    {
+        "county": "臺南市",
+        "city": "新化區",
+        "households": 16284,
+        "population": 41742,
+        "male": 21023,
+        "female": 20719
+    },
+    {
+        "county": "臺南市",
+        "city": "善化區",
+        "households": 23704,
+        "population": 54034,
+        "male": 27111,
+        "female": 26923
+    },
+    {
+        "county": "臺南市",
+        "city": "新市區",
+        "households": 15977,
+        "population": 38166,
+        "male": 19188,
+        "female": 18978
+    },
+    {
+        "county": "臺南市",
+        "city": "安定區",
+        "households": 12042,
+        "population": 29576,
+        "male": 15185,
+        "female": 14391
+    },
+    {
+        "county": "臺南市",
+        "city": "山上區",
+        "households": 2785,
+        "population": 6689,
+        "male": 3537,
+        "female": 3152
+    },
+    {
+        "county": "臺南市",
+        "city": "玉井區",
+        "households": 5442,
+        "population": 12487,
+        "male": 6437,
+        "female": 6050
+    },
+    {
+        "county": "臺南市",
+        "city": "楠西區",
+        "households": 3532,
+        "population": 8220,
+        "male": 4334,
+        "female": 3886
+    },
+    {
+        "county": "臺南市",
+        "city": "南化區",
+        "households": 2821,
+        "population": 7441,
+        "male": 3995,
+        "female": 3446
+    },
+    {
+        "county": "臺南市",
+        "city": "左鎮區",
+        "households": 1770,
+        "population": 4025,
+        "male": 2297,
+        "female": 1728
+    },
+    {
+        "county": "臺南市",
+        "city": "仁德區",
+        "households": 32833,
+        "population": 77784,
+        "male": 38869,
+        "female": 38915
+    },
+    {
+        "county": "臺南市",
+        "city": "歸仁區",
+        "households": 28413,
+        "population": 71254,
+        "male": 35729,
+        "female": 35525
+    },
+    {
+        "county": "臺南市",
+        "city": "關廟區",
+        "households": 12638,
+        "population": 32855,
+        "male": 16715,
+        "female": 16140
+    },
+    {
+        "county": "臺南市",
+        "city": "龍崎區",
+        "households": 1413,
+        "population": 3140,
+        "male": 1731,
+        "female": 1409
+    },
+    {
+        "county": "臺南市",
+        "city": "永康區",
+        "households": 100023,
+        "population": 235956,
+        "male": 115115,
+        "female": 120841
+    },
+    {
+        "county": "臺南市",
+        "city": "東區",
+        "households": 79591,
+        "population": 179317,
+        "male": 84702,
+        "female": 94615
+    },
+    {
+        "county": "臺南市",
+        "city": "南區",
+        "households": 50583,
+        "population": 118076,
+        "male": 57762,
+        "female": 60314
+    },
+    {
+        "county": "臺南市",
+        "city": "北區",
+        "households": 56165,
+        "population": 124987,
+        "male": 60095,
+        "female": 64892
+    },
+    {
+        "county": "臺南市",
+        "city": "安南區",
+        "households": 79588,
+        "population": 204590,
+        "male": 102210,
+        "female": 102380
+    },
+    {
+        "county": "臺南市",
+        "city": "安平區",
+        "households": 33303,
+        "population": 71980,
+        "male": 33474,
+        "female": 38506
+    },
+    {
+        "county": "臺南市",
+        "city": "中西區",
+        "households": 34486,
+        "population": 74334,
+        "male": 35828,
+        "female": 38506
+    },
+    {
+        "county": "高雄市",
+        "city": "鹽埕區",
+        "households": 11158,
+        "population": 21562,
+        "male": 10585,
+        "female": 10977
+    },
+    {
+        "county": "高雄市",
+        "city": "鼓山區",
+        "households": 64979,
+        "population": 140018,
+        "male": 66262,
+        "female": 73756
+    },
+    {
+        "county": "高雄市",
+        "city": "左營區",
+        "households": 90028,
+        "population": 197154,
+        "male": 93077,
+        "female": 104077
+    },
+    {
+        "county": "高雄市",
+        "city": "楠梓區",
+        "households": 86947,
+        "population": 195122,
+        "male": 94795,
+        "female": 100327
+    },
+    {
+        "county": "高雄市",
+        "city": "三民區",
+        "households": 150962,
+        "population": 326903,
+        "male": 155554,
+        "female": 171349
+    },
+    {
+        "county": "高雄市",
+        "city": "新興區",
+        "households": 25678,
+        "population": 49709,
+        "male": 23519,
+        "female": 26190
+    },
+    {
+        "county": "高雄市",
+        "city": "前金區",
+        "households": 15262,
+        "population": 27398,
+        "male": 12749,
+        "female": 14649
+    },
+    {
+        "county": "高雄市",
+        "city": "苓雅區",
+        "households": 77387,
+        "population": 159487,
+        "male": 75281,
+        "female": 84206
+    },
+    {
+        "county": "高雄市",
+        "city": "前鎮區",
+        "households": 82602,
+        "population": 174925,
+        "male": 84788,
+        "female": 90137
+    },
+    {
+        "county": "高雄市",
+        "city": "旗津區",
+        "households": 10473,
+        "population": 24321,
+        "male": 12405,
+        "female": 11916
+    },
+    {
+        "county": "高雄市",
+        "city": "小港區",
+        "households": 72389,
+        "population": 152815,
+        "male": 74945,
+        "female": 77870
+    },
+    {
+        "county": "高雄市",
+        "city": "鳳山區",
+        "households": 156006,
+        "population": 351383,
+        "male": 169931,
+        "female": 181452
+    },
+    {
+        "county": "高雄市",
+        "city": "林園區",
+        "households": 28665,
+        "population": 66798,
+        "male": 33316,
+        "female": 33482
+    },
+    {
+        "county": "高雄市",
+        "city": "大寮區",
+        "households": 47876,
+        "population": 111568,
+        "male": 56250,
+        "female": 55318
+    },
+    {
+        "county": "高雄市",
+        "city": "大樹區",
+        "households": 15154,
+        "population": 39606,
+        "male": 20094,
+        "female": 19512
+    },
+    {
+        "county": "高雄市",
+        "city": "大社區",
+        "households": 14602,
+        "population": 33513,
+        "male": 16929,
+        "female": 16584
+    },
+    {
+        "county": "高雄市",
+        "city": "仁武區",
+        "households": 45053,
+        "population": 100838,
+        "male": 50398,
+        "female": 50440
+    },
+    {
+        "county": "高雄市",
+        "city": "鳥松區",
+        "households": 20563,
+        "population": 43269,
+        "male": 21609,
+        "female": 21660
+    },
+    {
+        "county": "高雄市",
+        "city": "岡山區",
+        "households": 38413,
+        "population": 93992,
+        "male": 46081,
+        "female": 47911
+    },
+    {
+        "county": "高雄市",
+        "city": "橋頭區",
+        "households": 19969,
+        "population": 43948,
+        "male": 21902,
+        "female": 22046
+    },
+    {
+        "county": "高雄市",
+        "city": "燕巢區",
+        "households": 11559,
+        "population": 28161,
+        "male": 14667,
+        "female": 13494
+    },
+    {
+        "county": "高雄市",
+        "city": "田寮區",
+        "households": 2918,
+        "population": 5977,
+        "male": 3302,
+        "female": 2675
+    },
+    {
+        "county": "高雄市",
+        "city": "阿蓮區",
+        "households": 10035,
+        "population": 26468,
+        "male": 13229,
+        "female": 13239
+    },
+    {
+        "county": "高雄市",
+        "city": "路竹區",
+        "households": 18055,
+        "population": 48381,
+        "male": 24511,
+        "female": 23870
+    },
+    {
+        "county": "高雄市",
+        "city": "湖內區",
+        "households": 12103,
+        "population": 29118,
+        "male": 14777,
+        "female": 14341
+    },
+    {
+        "county": "高雄市",
+        "city": "茄萣區",
+        "households": 10946,
+        "population": 28387,
+        "male": 14426,
+        "female": 13961
+    },
+    {
+        "county": "高雄市",
+        "city": "永安區",
+        "households": 5824,
+        "population": 13381,
+        "male": 6624,
+        "female": 6757
+    },
+    {
+        "county": "高雄市",
+        "city": "彌陀區",
+        "households": 6972,
+        "population": 17558,
+        "male": 8895,
+        "female": 8663
+    },
+    {
+        "county": "高雄市",
+        "city": "梓官區",
+        "households": 14086,
+        "population": 34494,
+        "male": 17610,
+        "female": 16884
+    },
+    {
+        "county": "高雄市",
+        "city": "旗山區",
+        "households": 14343,
+        "population": 32836,
+        "male": 16796,
+        "female": 16040
+    },
+    {
+        "county": "高雄市",
+        "city": "美濃區",
+        "households": 16060,
+        "population": 35568,
+        "male": 18672,
+        "female": 16896
+    },
+    {
+        "county": "高雄市",
+        "city": "六龜區",
+        "households": 5363,
+        "population": 11009,
+        "male": 5890,
+        "female": 5119
+    },
+    {
+        "county": "高雄市",
+        "city": "甲仙區",
+        "households": 2292,
+        "population": 5172,
+        "male": 2723,
+        "female": 2449
+    },
+    {
+        "county": "高雄市",
+        "city": "杉林區",
+        "households": 4835,
+        "population": 10345,
+        "male": 5629,
+        "female": 4716
+    },
+    {
+        "county": "高雄市",
+        "city": "內門區",
+        "households": 5226,
+        "population": 12395,
+        "male": 6659,
+        "female": 5736
+    },
+    {
+        "county": "高雄市",
+        "city": "茂林區",
+        "households": 651,
+        "population": 1893,
+        "male": 930,
+        "female": 963
+    },
+    {
+        "county": "高雄市",
+        "city": "桃源區",
+        "households": 1481,
+        "population": 4155,
+        "male": 2157,
+        "female": 1998
+    },
+    {
+        "county": "高雄市",
+        "city": "那瑪夏區",
+        "households": 957,
+        "population": 3087,
+        "male": 1581,
+        "female": 1506
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "宜蘭市",
+        "households": 41606,
+        "population": 93886,
+        "male": 45507,
+        "female": 48379
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "羅東鎮",
+        "households": 28929,
+        "population": 67952,
+        "male": 32018,
+        "female": 35934
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "蘇澳鎮",
+        "households": 15351,
+        "population": 36146,
+        "male": 18284,
+        "female": 17862
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "頭城鎮",
+        "households": 11649,
+        "population": 27857,
+        "male": 14276,
+        "female": 13581
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "礁溪鄉",
+        "households": 17922,
+        "population": 36484,
+        "male": 18638,
+        "female": 17846
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "壯圍鄉",
+        "households": 10483,
+        "population": 24519,
+        "male": 12716,
+        "female": 11803
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "員山鄉",
+        "households": 13784,
+        "population": 32209,
+        "male": 16892,
+        "female": 15317
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "冬山鄉",
+        "households": 22775,
+        "population": 52951,
+        "male": 26660,
+        "female": 26291
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "五結鄉",
+        "households": 18815,
+        "population": 41642,
+        "male": 20928,
+        "female": 20714
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "三星鄉",
+        "households": 10291,
+        "population": 21461,
+        "male": 11466,
+        "female": 9995
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "大同鄉",
+        "households": 2109,
+        "population": 6033,
+        "male": 3245,
+        "female": 2788
+    },
+    {
+        "county": "宜蘭縣",
+        "city": "南澳鄉",
+        "households": 2200,
+        "population": 6229,
+        "male": 3157,
+        "female": 3072
+    },
+    {
+        "county": "新竹縣",
+        "city": "竹北市",
+        "households": 91422,
+        "population": 221315,
+        "male": 109938,
+        "female": 111377
+    },
+    {
+        "county": "新竹縣",
+        "city": "關西鎮",
+        "households": 10009,
+        "population": 26835,
+        "male": 14237,
+        "female": 12598
+    },
+    {
+        "county": "新竹縣",
+        "city": "新埔鎮",
+        "households": 13848,
+        "population": 33156,
+        "male": 17658,
+        "female": 15498
+    },
+    {
+        "county": "新竹縣",
+        "city": "竹東鎮",
+        "households": 40147,
+        "population": 97424,
+        "male": 49043,
+        "female": 48381
+    },
+    {
+        "county": "新竹縣",
+        "city": "湖口鄉",
+        "households": 35578,
+        "population": 85218,
+        "male": 42823,
+        "female": 42395
+    },
+    {
+        "county": "新竹縣",
+        "city": "橫山鄉",
+        "households": 4503,
+        "population": 11927,
+        "male": 6409,
+        "female": 5518
+    },
+    {
+        "county": "新竹縣",
+        "city": "新豐鄉",
+        "households": 24138,
+        "population": 60153,
+        "male": 30850,
+        "female": 29303
+    },
+    {
+        "county": "新竹縣",
+        "city": "芎林鄉",
+        "households": 8321,
+        "population": 20298,
+        "male": 10753,
+        "female": 9545
+    },
+    {
+        "county": "新竹縣",
+        "city": "寶山鄉",
+        "households": 6708,
+        "population": 14560,
+        "male": 7827,
+        "female": 6733
+    },
+    {
+        "county": "新竹縣",
+        "city": "北埔鄉",
+        "households": 3185,
+        "population": 8183,
+        "male": 4472,
+        "female": 3711
+    },
+    {
+        "county": "新竹縣",
+        "city": "峨眉鄉",
+        "households": 2119,
+        "population": 4883,
+        "male": 2673,
+        "female": 2210
+    },
+    {
+        "county": "新竹縣",
+        "city": "尖石鄉",
+        "households": 3003,
+        "population": 9558,
+        "male": 4969,
+        "female": 4589
+    },
+    {
+        "county": "新竹縣",
+        "city": "五峰鄉",
+        "households": 1798,
+        "population": 4398,
+        "male": 2351,
+        "female": 2047
+    },
+    {
+        "county": "苗栗縣",
+        "city": "苗栗市",
+        "households": 35448,
+        "population": 85120,
+        "male": 42049,
+        "female": 43071
+    },
+    {
+        "county": "苗栗縣",
+        "city": "頭份市",
+        "households": 43997,
+        "population": 108301,
+        "male": 54549,
+        "female": 53752
+    },
+    {
+        "county": "苗栗縣",
+        "city": "苑裡鎮",
+        "households": 16901,
+        "population": 42805,
+        "male": 22275,
+        "female": 20530
+    },
+    {
+        "county": "苗栗縣",
+        "city": "通霄鎮",
+        "households": 11950,
+        "population": 30403,
+        "male": 16094,
+        "female": 14309
+    },
+    {
+        "county": "苗栗縣",
+        "city": "竹南鎮",
+        "households": 37189,
+        "population": 91590,
+        "male": 45904,
+        "female": 45686
+    },
+    {
+        "county": "苗栗縣",
+        "city": "後龍鎮",
+        "households": 13220,
+        "population": 33321,
+        "male": 17545,
+        "female": 15776
+    },
+    {
+        "county": "苗栗縣",
+        "city": "卓蘭鎮",
+        "households": 5761,
+        "population": 14239,
+        "male": 7448,
+        "female": 6791
+    },
+    {
+        "county": "苗栗縣",
+        "city": "大湖鄉",
+        "households": 5101,
+        "population": 12037,
+        "male": 6413,
+        "female": 5624
+    },
+    {
+        "county": "苗栗縣",
+        "city": "公館鄉",
+        "households": 11641,
+        "population": 30138,
+        "male": 15669,
+        "female": 14469
+    },
+    {
+        "county": "苗栗縣",
+        "city": "銅鑼鄉",
+        "households": 6469,
+        "population": 16129,
+        "male": 8493,
+        "female": 7636
+    },
+    {
+        "county": "苗栗縣",
+        "city": "南庄鄉",
+        "households": 3801,
+        "population": 8534,
+        "male": 4641,
+        "female": 3893
+    },
+    {
+        "county": "苗栗縣",
+        "city": "頭屋鄉",
+        "households": 3784,
+        "population": 9312,
+        "male": 4976,
+        "female": 4336
+    },
+    {
+        "county": "苗栗縣",
+        "city": "三義鄉",
+        "households": 5787,
+        "population": 14294,
+        "male": 7577,
+        "female": 6717
+    },
+    {
+        "county": "苗栗縣",
+        "city": "西湖鄉",
+        "households": 2569,
+        "population": 5810,
+        "male": 3297,
+        "female": 2513
+    },
+    {
+        "county": "苗栗縣",
+        "city": "造橋鄉",
+        "households": 4520,
+        "population": 11462,
+        "male": 6086,
+        "female": 5376
+    },
+    {
+        "county": "苗栗縣",
+        "city": "三灣鄉",
+        "households": 2304,
+        "population": 5650,
+        "male": 3082,
+        "female": 2568
+    },
+    {
+        "county": "苗栗縣",
+        "city": "獅潭鄉",
+        "households": 1730,
+        "population": 3883,
+        "male": 2130,
+        "female": 1753
+    },
+    {
+        "county": "苗栗縣",
+        "city": "泰安鄉",
+        "households": 1983,
+        "population": 5419,
+        "male": 2898,
+        "female": 2521
+    },
+    {
+        "county": "彰化縣",
+        "city": "彰化市",
+        "households": 85620,
+        "population": 218083,
+        "male": 106657,
+        "female": 111426
+    },
+    {
+        "county": "彰化縣",
+        "city": "員林市",
+        "households": 46628,
+        "population": 121401,
+        "male": 59496,
+        "female": 61905
+    },
+    {
+        "county": "彰化縣",
+        "city": "鹿港鎮",
+        "households": 28764,
+        "population": 81496,
+        "male": 41254,
+        "female": 40242
+    },
+    {
+        "county": "彰化縣",
+        "city": "和美鎮",
+        "households": 31812,
+        "population": 85833,
+        "male": 43576,
+        "female": 42257
+    },
+    {
+        "county": "彰化縣",
+        "city": "北斗鎮",
+        "households": 12629,
+        "population": 32857,
+        "male": 16440,
+        "female": 16417
+    },
+    {
+        "county": "彰化縣",
+        "city": "溪湖鎮",
+        "households": 19025,
+        "population": 52385,
+        "male": 26434,
+        "female": 25951
+    },
+    {
+        "county": "彰化縣",
+        "city": "田中鎮",
+        "households": 14540,
+        "population": 37922,
+        "male": 19321,
+        "female": 18601
+    },
+    {
+        "county": "彰化縣",
+        "city": "二林鎮",
+        "households": 17626,
+        "population": 45744,
+        "male": 23462,
+        "female": 22282
+    },
+    {
+        "county": "彰化縣",
+        "city": "線西鄉",
+        "households": 5436,
+        "population": 16005,
+        "male": 8242,
+        "female": 7763
+    },
+    {
+        "county": "彰化縣",
+        "city": "伸港鄉",
+        "households": 12931,
+        "population": 37893,
+        "male": 18982,
+        "female": 18911
+    },
+    {
+        "county": "彰化縣",
+        "city": "福興鄉",
+        "households": 15464,
+        "population": 43789,
+        "male": 22805,
+        "female": 20984
+    },
+    {
+        "county": "彰化縣",
+        "city": "秀水鄉",
+        "households": 13005,
+        "population": 36988,
+        "male": 19072,
+        "female": 17916
+    },
+    {
+        "county": "彰化縣",
+        "city": "花壇鄉",
+        "households": 15989,
+        "population": 43035,
+        "male": 21989,
+        "female": 21046
+    },
+    {
+        "county": "彰化縣",
+        "city": "芬園鄉",
+        "households": 7575,
+        "population": 21060,
+        "male": 11070,
+        "female": 9990
+    },
+    {
+        "county": "彰化縣",
+        "city": "大村鄉",
+        "households": 13798,
+        "population": 38357,
+        "male": 19541,
+        "female": 18816
+    },
+    {
+        "county": "彰化縣",
+        "city": "埔鹽鄉",
+        "households": 10964,
+        "population": 29687,
+        "male": 15660,
+        "female": 14027
+    },
+    {
+        "county": "彰化縣",
+        "city": "埔心鄉",
+        "households": 12428,
+        "population": 32830,
+        "male": 16843,
+        "female": 15987
+    },
+    {
+        "county": "彰化縣",
+        "city": "永靖鄉",
+        "households": 12278,
+        "population": 33870,
+        "male": 17490,
+        "female": 16380
+    },
+    {
+        "county": "彰化縣",
+        "city": "社頭鄉",
+        "households": 14809,
+        "population": 39928,
+        "male": 20506,
+        "female": 19422
+    },
+    {
+        "county": "彰化縣",
+        "city": "二水鄉",
+        "households": 5392,
+        "population": 13033,
+        "male": 6864,
+        "female": 6169
+    },
+    {
+        "county": "彰化縣",
+        "city": "田尾鄉",
+        "households": 9136,
+        "population": 24875,
+        "male": 12864,
+        "female": 12011
+    },
+    {
+        "county": "彰化縣",
+        "city": "埤頭鄉",
+        "households": 10110,
+        "population": 27537,
+        "male": 14217,
+        "female": 13320
+    },
+    {
+        "county": "彰化縣",
+        "city": "芳苑鄉",
+        "households": 10965,
+        "population": 29446,
+        "male": 15618,
+        "female": 13828
+    },
+    {
+        "county": "彰化縣",
+        "city": "大城鄉",
+        "households": 5169,
+        "population": 13948,
+        "male": 7539,
+        "female": 6409
+    },
+    {
+        "county": "彰化縣",
+        "city": "竹塘鄉",
+        "households": 4910,
+        "population": 13873,
+        "male": 7313,
+        "female": 6560
+    },
+    {
+        "county": "彰化縣",
+        "city": "溪州鄉",
+        "households": 9886,
+        "population": 26842,
+        "male": 13985,
+        "female": 12857
+    },
+    {
+        "county": "南投縣",
+        "city": "南投市",
+        "households": 38548,
+        "population": 95264,
+        "male": 47291,
+        "female": 47973
+    },
+    {
+        "county": "南投縣",
+        "city": "埔里鎮",
+        "households": 31147,
+        "population": 75498,
+        "male": 37175,
+        "female": 38323
+    },
+    {
+        "county": "南投縣",
+        "city": "草屯鎮",
+        "households": 38377,
+        "population": 98252,
+        "male": 48797,
+        "female": 49455
+    },
+    {
+        "county": "南投縣",
+        "city": "竹山鎮",
+        "households": 21085,
+        "population": 49301,
+        "male": 25053,
+        "female": 24248
+    },
+    {
+        "county": "南投縣",
+        "city": "集集鎮",
+        "households": 4419,
+        "population": 10097,
+        "male": 5194,
+        "female": 4903
+    },
+    {
+        "county": "南投縣",
+        "city": "名間鄉",
+        "households": 13569,
+        "population": 34035,
+        "male": 17886,
+        "female": 16149
+    },
+    {
+        "county": "南投縣",
+        "city": "鹿谷鄉",
+        "households": 7761,
+        "population": 15253,
+        "male": 8119,
+        "female": 7134
+    },
+    {
+        "county": "南投縣",
+        "city": "中寮鄉",
+        "households": 5622,
+        "population": 12720,
+        "male": 6947,
+        "female": 5773
+    },
+    {
+        "county": "南投縣",
+        "city": "魚池鄉",
+        "households": 5743,
+        "population": 13926,
+        "male": 7289,
+        "female": 6637
+    },
+    {
+        "county": "南投縣",
+        "city": "國姓鄉",
+        "households": 7023,
+        "population": 15663,
+        "male": 8441,
+        "female": 7222
+    },
+    {
+        "county": "南投縣",
+        "city": "水里鄉",
+        "households": 7126,
+        "population": 15232,
+        "male": 7931,
+        "female": 7301
+    },
+    {
+        "county": "南投縣",
+        "city": "信義鄉",
+        "households": 5241,
+        "population": 14749,
+        "male": 7859,
+        "female": 6890
+    },
+    {
+        "county": "南投縣",
+        "city": "仁愛鄉",
+        "households": 4956,
+        "population": 15194,
+        "male": 7806,
+        "female": 7388
+    },
+    {
+        "county": "雲林縣",
+        "city": "斗六市",
+        "households": 45089,
+        "population": 108909,
+        "male": 53306,
+        "female": 55603
+    },
+    {
+        "county": "雲林縣",
+        "city": "斗南鎮",
+        "households": 18139,
+        "population": 43097,
+        "male": 21704,
+        "female": 21393
+    },
+    {
+        "county": "雲林縣",
+        "city": "虎尾鎮",
+        "households": 30046,
+        "population": 71100,
+        "male": 35496,
+        "female": 35604
+    },
+    {
+        "county": "雲林縣",
+        "city": "西螺鎮",
+        "households": 16840,
+        "population": 43568,
+        "male": 21821,
+        "female": 21747
+    },
+    {
+        "county": "雲林縣",
+        "city": "土庫鎮",
+        "households": 10595,
+        "population": 26968,
+        "male": 13993,
+        "female": 12975
+    },
+    {
+        "county": "雲林縣",
+        "city": "北港鎮",
+        "households": 16685,
+        "population": 36460,
+        "male": 18617,
+        "female": 17843
+    },
+    {
+        "county": "雲林縣",
+        "city": "古坑鄉",
+        "households": 12208,
+        "population": 28732,
+        "male": 14975,
+        "female": 13757
+    },
+    {
+        "county": "雲林縣",
+        "city": "大埤鄉",
+        "households": 6954,
+        "population": 17265,
+        "male": 9139,
+        "female": 8126
+    },
+    {
+        "county": "雲林縣",
+        "city": "莿桐鄉",
+        "households": 10186,
+        "population": 26982,
+        "male": 13938,
+        "female": 13044
+    },
+    {
+        "county": "雲林縣",
+        "city": "林內鄉",
+        "households": 6303,
+        "population": 16121,
+        "male": 8412,
+        "female": 7709
+    },
+    {
+        "county": "雲林縣",
+        "city": "二崙鄉",
+        "households": 9433,
+        "population": 23740,
+        "male": 12676,
+        "female": 11064
+    },
+    {
+        "county": "雲林縣",
+        "city": "崙背鄉",
+        "households": 9216,
+        "population": 21951,
+        "male": 11595,
+        "female": 10356
+    },
+    {
+        "county": "雲林縣",
+        "city": "麥寮鄉",
+        "households": 16269,
+        "population": 48197,
+        "male": 23698,
+        "female": 24499
+    },
+    {
+        "county": "雲林縣",
+        "city": "東勢鄉",
+        "households": 5823,
+        "population": 12725,
+        "male": 7031,
+        "female": 5694
+    },
+    {
+        "county": "雲林縣",
+        "city": "褒忠鄉",
+        "households": 4641,
+        "population": 11385,
+        "male": 6103,
+        "female": 5282
+    },
+    {
+        "county": "雲林縣",
+        "city": "臺西鄉",
+        "households": 8358,
+        "population": 20351,
+        "male": 10830,
+        "female": 9521
+    },
+    {
+        "county": "雲林縣",
+        "city": "元長鄉",
+        "households": 9366,
+        "population": 22182,
+        "male": 12098,
+        "female": 10084
+    },
+    {
+        "county": "雲林縣",
+        "city": "四湖鄉",
+        "households": 8484,
+        "population": 19883,
+        "male": 10876,
+        "female": 9007
+    },
+    {
+        "county": "雲林縣",
+        "city": "口湖鄉",
+        "households": 9170,
+        "population": 23651,
+        "male": 12547,
+        "female": 11104
+    },
+    {
+        "county": "雲林縣",
+        "city": "水林鄉",
+        "households": 9468,
+        "population": 21437,
+        "male": 11735,
+        "female": 9702
+    },
+    {
+        "county": "嘉義縣",
+        "city": "太保市",
+        "households": 16220,
+        "population": 39607,
+        "male": 19896,
+        "female": 19711
+    },
+    {
+        "county": "嘉義縣",
+        "city": "朴子市",
+        "households": 17167,
+        "population": 39793,
+        "male": 19894,
+        "female": 19899
+    },
+    {
+        "county": "嘉義縣",
+        "city": "布袋鎮",
+        "households": 9804,
+        "population": 23061,
+        "male": 11786,
+        "female": 11275
+    },
+    {
+        "county": "嘉義縣",
+        "city": "大林鎮",
+        "households": 12374,
+        "population": 29345,
+        "male": 14788,
+        "female": 14557
+    },
+    {
+        "county": "嘉義縣",
+        "city": "民雄鄉",
+        "households": 28687,
+        "population": 69162,
+        "male": 35087,
+        "female": 34075
+    },
+    {
+        "county": "嘉義縣",
+        "city": "溪口鄉",
+        "households": 5307,
+        "population": 12421,
+        "male": 6672,
+        "female": 5749
+    },
+    {
+        "county": "嘉義縣",
+        "city": "新港鄉",
+        "households": 11352,
+        "population": 28698,
+        "male": 15122,
+        "female": 13576
+    },
+    {
+        "county": "嘉義縣",
+        "city": "六腳鄉",
+        "households": 8760,
+        "population": 19743,
+        "male": 10516,
+        "female": 9227
+    },
+    {
+        "county": "嘉義縣",
+        "city": "東石鄉",
+        "households": 8952,
+        "population": 21388,
+        "male": 11331,
+        "female": 10057
+    },
+    {
+        "county": "嘉義縣",
+        "city": "義竹鄉",
+        "households": 6978,
+        "population": 15652,
+        "male": 8177,
+        "female": 7475
+    },
+    {
+        "county": "嘉義縣",
+        "city": "鹿草鄉",
+        "households": 5896,
+        "population": 13258,
+        "male": 7209,
+        "female": 6049
+    },
+    {
+        "county": "嘉義縣",
+        "city": "水上鄉",
+        "households": 19818,
+        "population": 46332,
+        "male": 23865,
+        "female": 22467
+    },
+    {
+        "county": "嘉義縣",
+        "city": "中埔鄉",
+        "households": 16965,
+        "population": 40908,
+        "male": 21199,
+        "female": 19709
+    },
+    {
+        "county": "嘉義縣",
+        "city": "竹崎鄉",
+        "households": 12161,
+        "population": 31698,
+        "male": 16785,
+        "female": 14913
+    },
+    {
+        "county": "嘉義縣",
+        "city": "梅山鄉",
+        "households": 6943,
+        "population": 16994,
+        "male": 8966,
+        "female": 8028
+    },
+    {
+        "county": "嘉義縣",
+        "city": "番路鄉",
+        "households": 4478,
+        "population": 10460,
+        "male": 5575,
+        "female": 4885
+    },
+    {
+        "county": "嘉義縣",
+        "city": "大埔鄉",
+        "households": 1852,
+        "population": 4110,
+        "male": 2073,
+        "female": 2037
+    },
+    {
+        "county": "嘉義縣",
+        "city": "阿里山鄉",
+        "households": 1852,
+        "population": 5136,
+        "male": 2662,
+        "female": 2474
+    },
+    {
+        "county": "屏東縣",
+        "city": "屏東市",
+        "households": 80956,
+        "population": 189823,
+        "male": 92498,
+        "female": 97325
+    },
+    {
+        "county": "屏東縣",
+        "city": "潮州鎮",
+        "households": 22734,
+        "population": 53372,
+        "male": 26258,
+        "female": 27114
+    },
+    {
+        "county": "屏東縣",
+        "city": "東港鎮",
+        "households": 18881,
+        "population": 45470,
+        "male": 22675,
+        "female": 22795
+    },
+    {
+        "county": "屏東縣",
+        "city": "恆春鎮",
+        "households": 12328,
+        "population": 28284,
+        "male": 14276,
+        "female": 14008
+    },
+    {
+        "county": "屏東縣",
+        "city": "萬丹鄉",
+        "households": 17513,
+        "population": 48495,
+        "male": 24960,
+        "female": 23535
+    },
+    {
+        "county": "屏東縣",
+        "city": "長治鄉",
+        "households": 11787,
+        "population": 29019,
+        "male": 14875,
+        "female": 14144
+    },
+    {
+        "county": "屏東縣",
+        "city": "麟洛鄉",
+        "households": 4430,
+        "population": 10449,
+        "male": 5336,
+        "female": 5113
+    },
+    {
+        "county": "屏東縣",
+        "city": "九如鄉",
+        "households": 8111,
+        "population": 21280,
+        "male": 10851,
+        "female": 10429
+    },
+    {
+        "county": "屏東縣",
+        "city": "里港鄉",
+        "households": 9108,
+        "population": 24649,
+        "male": 12347,
+        "female": 12302
+    },
+    {
+        "county": "屏東縣",
+        "city": "鹽埔鄉",
+        "households": 8545,
+        "population": 22840,
+        "male": 11832,
+        "female": 11008
+    },
+    {
+        "county": "屏東縣",
+        "city": "高樹鄉",
+        "households": 9304,
+        "population": 21529,
+        "male": 11290,
+        "female": 10239
+    },
+    {
+        "county": "屏東縣",
+        "city": "萬巒鄉",
+        "households": 7011,
+        "population": 18392,
+        "male": 9600,
+        "female": 8792
+    },
+    {
+        "county": "屏東縣",
+        "city": "內埔鄉",
+        "households": 21431,
+        "population": 52505,
+        "male": 26718,
+        "female": 25787
+    },
+    {
+        "county": "屏東縣",
+        "city": "竹田鄉",
+        "households": 6053,
+        "population": 15291,
+        "male": 8147,
+        "female": 7144
+    },
+    {
+        "county": "屏東縣",
+        "city": "新埤鄉",
+        "households": 3562,
+        "population": 8907,
+        "male": 4659,
+        "female": 4248
+    },
+    {
+        "county": "屏東縣",
+        "city": "枋寮鄉",
+        "households": 9040,
+        "population": 22010,
+        "male": 11339,
+        "female": 10671
+    },
+    {
+        "county": "屏東縣",
+        "city": "新園鄉",
+        "households": 12499,
+        "population": 31336,
+        "male": 16188,
+        "female": 15148
+    },
+    {
+        "county": "屏東縣",
+        "city": "崁頂鄉",
+        "households": 4791,
+        "population": 14272,
+        "male": 7138,
+        "female": 7134
+    },
+    {
+        "county": "屏東縣",
+        "city": "林邊鄉",
+        "households": 6646,
+        "population": 15601,
+        "male": 7904,
+        "female": 7697
+    },
+    {
+        "county": "屏東縣",
+        "city": "南州鄉",
+        "households": 4007,
+        "population": 9547,
+        "male": 4838,
+        "female": 4709
+    },
+    {
+        "county": "屏東縣",
+        "city": "佳冬鄉",
+        "households": 7163,
+        "population": 17038,
+        "male": 8753,
+        "female": 8285
+    },
+    {
+        "county": "屏東縣",
+        "city": "琉球鄉",
+        "households": 5280,
+        "population": 12070,
+        "male": 6520,
+        "female": 5550
+    },
+    {
+        "county": "屏東縣",
+        "city": "車城鄉",
+        "households": 3531,
+        "population": 7553,
+        "male": 4003,
+        "female": 3550
+    },
+    {
+        "county": "屏東縣",
+        "city": "滿州鄉",
+        "households": 2975,
+        "population": 6917,
+        "male": 3714,
+        "female": 3203
+    },
+    {
+        "county": "屏東縣",
+        "city": "枋山鄉",
+        "households": 2041,
+        "population": 4922,
+        "male": 2546,
+        "female": 2376
+    },
+    {
+        "county": "屏東縣",
+        "city": "三地門鄉",
+        "households": 2486,
+        "population": 7643,
+        "male": 3792,
+        "female": 3851
+    },
+    {
+        "county": "屏東縣",
+        "city": "霧臺鄉",
+        "households": 1115,
+        "population": 3164,
+        "male": 1580,
+        "female": 1584
+    },
+    {
+        "county": "屏東縣",
+        "city": "瑪家鄉",
+        "households": 2321,
+        "population": 6666,
+        "male": 3303,
+        "female": 3363
+    },
+    {
+        "county": "屏東縣",
+        "city": "泰武鄉",
+        "households": 1530,
+        "population": 5198,
+        "male": 2639,
+        "female": 2559
+    },
+    {
+        "county": "屏東縣",
+        "city": "來義鄉",
+        "households": 2392,
+        "population": 7274,
+        "male": 3602,
+        "female": 3672
+    },
+    {
+        "county": "屏東縣",
+        "city": "春日鄉",
+        "households": 1554,
+        "population": 4871,
+        "male": 2458,
+        "female": 2413
+    },
+    {
+        "county": "屏東縣",
+        "city": "獅子鄉",
+        "households": 1667,
+        "population": 4820,
+        "male": 2454,
+        "female": 2366
+    },
+    {
+        "county": "屏東縣",
+        "city": "牡丹鄉",
+        "households": 2101,
+        "population": 4709,
+        "male": 2322,
+        "female": 2387
+    },
+    {
+        "county": "臺東縣",
+        "city": "臺東市",
+        "households": 43732,
+        "population": 102013,
+        "male": 50246,
+        "female": 51767
+    },
+    {
+        "county": "臺東縣",
+        "city": "成功鎮",
+        "households": 5559,
+        "population": 12585,
+        "male": 6561,
+        "female": 6024
+    },
+    {
+        "county": "臺東縣",
+        "city": "關山鎮",
+        "households": 3225,
+        "population": 7662,
+        "male": 3932,
+        "female": 3730
+    },
+    {
+        "county": "臺東縣",
+        "city": "卑南鄉",
+        "households": 7109,
+        "population": 16154,
+        "male": 8336,
+        "female": 7818
+    },
+    {
+        "county": "臺東縣",
+        "city": "大武鄉",
+        "households": 2466,
+        "population": 5280,
+        "male": 2765,
+        "female": 2515
+    },
+    {
+        "county": "臺東縣",
+        "city": "太麻里鄉",
+        "households": 4931,
+        "population": 10443,
+        "male": 5488,
+        "female": 4955
+    },
+    {
+        "county": "臺東縣",
+        "city": "東河鄉",
+        "households": 3651,
+        "population": 7728,
+        "male": 4201,
+        "female": 3527
+    },
+    {
+        "county": "臺東縣",
+        "city": "長濱鄉",
+        "households": 2922,
+        "population": 6347,
+        "male": 3501,
+        "female": 2846
+    },
+    {
+        "county": "臺東縣",
+        "city": "鹿野鄉",
+        "households": 3016,
+        "population": 6946,
+        "male": 3642,
+        "female": 3304
+    },
+    {
+        "county": "臺東縣",
+        "city": "池上鄉",
+        "households": 3190,
+        "population": 7409,
+        "male": 3768,
+        "female": 3641
+    },
+    {
+        "county": "臺東縣",
+        "city": "綠島鄉",
+        "households": 1291,
+        "population": 4315,
+        "male": 2306,
+        "female": 2009
+    },
+    {
+        "county": "臺東縣",
+        "city": "延平鄉",
+        "households": 1085,
+        "population": 3619,
+        "male": 1845,
+        "female": 1774
+    },
+    {
+        "county": "臺東縣",
+        "city": "海端鄉",
+        "households": 1152,
+        "population": 4306,
+        "male": 2210,
+        "female": 2096
+    },
+    {
+        "county": "臺東縣",
+        "city": "達仁鄉",
+        "households": 1450,
+        "population": 3506,
+        "male": 1866,
+        "female": 1640
+    },
+    {
+        "county": "臺東縣",
+        "city": "金峰鄉",
+        "households": 1226,
+        "population": 3694,
+        "male": 1839,
+        "female": 1855
+    },
+    {
+        "county": "臺東縣",
+        "city": "蘭嶼鄉",
+        "households": 2042,
+        "population": 5204,
+        "male": 2608,
+        "female": 2596
+    },
+    {
+        "county": "花蓮縣",
+        "city": "花蓮市",
+        "households": 43524,
+        "population": 95543,
+        "male": 45526,
+        "female": 50017
+    },
+    {
+        "county": "花蓮縣",
+        "city": "鳳林鎮",
+        "households": 4394,
+        "population": 10037,
+        "male": 5186,
+        "female": 4851
+    },
+    {
+        "county": "花蓮縣",
+        "city": "玉里鎮",
+        "households": 9130,
+        "population": 20903,
+        "male": 10929,
+        "female": 9974
+    },
+    {
+        "county": "花蓮縣",
+        "city": "新城鄉",
+        "households": 8892,
+        "population": 20322,
+        "male": 10187,
+        "female": 10135
+    },
+    {
+        "county": "花蓮縣",
+        "city": "吉安鄉",
+        "households": 35456,
+        "population": 82668,
+        "male": 40844,
+        "female": 41824
+    },
+    {
+        "county": "花蓮縣",
+        "city": "壽豐鄉",
+        "households": 7658,
+        "population": 16536,
+        "male": 8709,
+        "female": 7827
+    },
+    {
+        "county": "花蓮縣",
+        "city": "光復鄉",
+        "households": 5271,
+        "population": 11550,
+        "male": 6026,
+        "female": 5524
+    },
+    {
+        "county": "花蓮縣",
+        "city": "豐濱鄉",
+        "households": 1709,
+        "population": 4035,
+        "male": 2258,
+        "female": 1777
+    },
+    {
+        "county": "花蓮縣",
+        "city": "瑞穗鄉",
+        "households": 4765,
+        "population": 10307,
+        "male": 5463,
+        "female": 4844
+    },
+    {
+        "county": "花蓮縣",
+        "city": "富里鄉",
+        "households": 4016,
+        "population": 9318,
+        "male": 4922,
+        "female": 4396
+    },
+    {
+        "county": "花蓮縣",
+        "city": "秀林鄉",
+        "households": 5417,
+        "population": 17334,
+        "male": 8756,
+        "female": 8578
+    },
+    {
+        "county": "花蓮縣",
+        "city": "萬榮鄉",
+        "households": 2207,
+        "population": 6106,
+        "male": 3175,
+        "female": 2931
+    },
+    {
+        "county": "花蓮縣",
+        "city": "卓溪鄉",
+        "households": 1744,
+        "population": 5800,
+        "male": 3112,
+        "female": 2688
+    },
+    {
+        "county": "澎湖縣",
+        "city": "馬公市",
+        "households": 27809,
+        "population": 62742,
+        "male": 31747,
+        "female": 30995
+    },
+    {
+        "county": "澎湖縣",
+        "city": "湖西鄉",
+        "households": 6888,
+        "population": 16260,
+        "male": 8455,
+        "female": 7805
+    },
+    {
+        "county": "澎湖縣",
+        "city": "白沙鄉",
+        "households": 3791,
+        "population": 10155,
+        "male": 5209,
+        "female": 4946
+    },
+    {
+        "county": "澎湖縣",
+        "city": "西嶼鄉",
+        "households": 3243,
+        "population": 8107,
+        "male": 4139,
+        "female": 3968
+    },
+    {
+        "county": "澎湖縣",
+        "city": "望安鄉",
+        "households": 2044,
+        "population": 5401,
+        "male": 2862,
+        "female": 2539
+    },
+    {
+        "county": "澎湖縣",
+        "city": "七美鄉",
+        "households": 1587,
+        "population": 4027,
+        "male": 2032,
+        "female": 1995
+    },
+    {
+        "county": "基隆市",
+        "city": "中正區",
+        "households": 25948,
+        "population": 51171,
+        "male": 25608,
+        "female": 25563
+    },
+    {
+        "county": "基隆市",
+        "city": "七堵區",
+        "households": 23649,
+        "population": 51837,
+        "male": 25777,
+        "female": 26060
+    },
+    {
+        "county": "基隆市",
+        "city": "暖暖區",
+        "households": 17535,
+        "population": 38203,
+        "male": 18970,
+        "female": 19233
+    },
+    {
+        "county": "基隆市",
+        "city": "仁愛區",
+        "households": 19133,
+        "population": 39102,
+        "male": 19129,
+        "female": 19973
+    },
+    {
+        "county": "基隆市",
+        "city": "中山區",
+        "households": 21406,
+        "population": 45170,
+        "male": 22721,
+        "female": 22449
+    },
+    {
+        "county": "基隆市",
+        "city": "安樂區",
+        "households": 36897,
+        "population": 79399,
+        "male": 38898,
+        "female": 40501
+    },
+    {
+        "county": "基隆市",
+        "city": "信義區",
+        "households": 24492,
+        "population": 52172,
+        "male": 25571,
+        "female": 26601
+    },
+    {
+        "county": "新竹市",
+        "city": "東區",
+        "households": 92707,
+        "population": 221746,
+        "male": 109277,
+        "female": 112469
+    },
+    {
+        "county": "新竹市",
+        "city": "北區",
+        "households": 66107,
+        "population": 154435,
+        "male": 75168,
+        "female": 79267
+    },
+    {
+        "county": "新竹市",
+        "city": "香山區",
+        "households": 31814,
+        "population": 79945,
+        "male": 40308,
+        "female": 39637
+    },
+    {
+        "county": "嘉義市",
+        "city": "東區",
+        "households": 49146,
+        "population": 116413,
+        "male": 54979,
+        "female": 61434
+    },
+    {
+        "county": "嘉義市",
+        "city": "西區",
+        "households": 60606,
+        "population": 145092,
+        "male": 69752,
+        "female": 75340
+    },
+    {
+        "county": "金門縣",
+        "city": "金城鎮",
+        "households": 13922,
+        "population": 40129,
+        "male": 19840,
+        "female": 20289
+    },
+    {
+        "county": "金門縣",
+        "city": "金湖鎮",
+        "households": 10642,
+        "population": 30106,
+        "male": 15036,
+        "female": 15070
+    },
+    {
+        "county": "金門縣",
+        "city": "金沙鎮",
+        "households": 7018,
+        "population": 19466,
+        "male": 9595,
+        "female": 9871
+    },
+    {
+        "county": "金門縣",
+        "city": "金寧鄉",
+        "households": 11852,
+        "population": 35081,
+        "male": 17523,
+        "female": 17558
+    },
+    {
+        "county": "金門縣",
+        "city": "烈嶼鄉",
+        "households": 3467,
+        "population": 11763,
+        "male": 5794,
+        "female": 5969
+    },
+    {
+        "county": "金門縣",
+        "city": "烏坵鄉",
+        "households": 131,
+        "population": 593,
+        "male": 308,
+        "female": 285
+    },
+    {
+        "county": "連江縣",
+        "city": "南竿鄉",
+        "households": 2448,
+        "population": 7630,
+        "male": 4312,
+        "female": 3318
+    },
+    {
+        "county": "連江縣",
+        "city": "北竿鄉",
+        "households": 969,
+        "population": 2890,
+        "male": 1664,
+        "female": 1226
+    },
+    {
+        "county": "連江縣",
+        "city": "莒光鄉",
+        "households": 375,
+        "population": 1584,
+        "male": 1005,
+        "female": 579
+    },
+    {
+        "county": "連江縣",
+        "city": "東引鄉",
+        "households": 379,
+        "population": 1523,
+        "male": 949,
+        "female": 574
+    }
+]
